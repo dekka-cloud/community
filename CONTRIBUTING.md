@@ -29,7 +29,7 @@ Write in Markdown, including GitHub's tables and task lists. Raw HTML isn't rend
 
 ## 3. Open a pull request
 
-Open a pull request from your fork and fill in its checklist. An automatic check confirms the front matter, images and folder layout, and tells you exactly what to fix if something is off.
+Open a pull request from your fork and fill in its checklist, which includes agreeing to the [contributor terms](TERMS.md). Everything in a pull request is public from the moment you open it. An automatic check confirms the front matter, images and folder layout, and tells you exactly what to fix if something is off.
 
 Any member of the Dekka team can review, and every post needs one approval from someone other than its author. A reviewer reads the post, tries the steps or reruns the benchmark where that's practical, and suggests changes in the pull request. Most posts go through a round or two. When it's ready, the reviewer merges it and it appears on [dekka.cloud/blog/community](https://dekka.cloud/blog/community) within a few minutes.
 

@@ -48,4 +48,4 @@ Naming other platforms is fine when the comparison is fair.
 
 ## Edits, corrections and removal
 
-Reviewers may edit a post for clarity, length and these rules before it goes live, and will agree any change of meaning with you first. After publication, Dekka may add a correction note when a fact changes, and may take down a post that turns out to break these rules. You can ask for your own post to be taken down at any time by opening an issue or emailing hello@dekka.cloud.
+Reviewers suggest changes in the pull request, and only the changes you accept are made. Once a post is live, Dekka never rewrites it, though it may add a note marked as its own when a fact changes, or take the post down if it breaks these rules. You can ask for your own post to be taken down at any time by opening an issue or emailing hello@dekka.cloud. The [contributor terms](TERMS.md) set all of this out in full.
