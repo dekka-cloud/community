@@ -1,0 +1,23 @@
+name: Topic (reviewers)
+description: An open topic that writers can claim. For Dekka reviewers.
+labels: [topic]
+body:
+  - type: textarea
+    id: brief
+    attributes:
+      label: The brief
+      description: What the post should cover, who it's for, and anything a writer needs to know before starting.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of post
+      options: [Guide, Benchmark, Explainer, Build story, AI tutorial, Migration story, Perspective, Event write-up]
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Dekka credit for the author
+      description: The amount of credit the published post earns.

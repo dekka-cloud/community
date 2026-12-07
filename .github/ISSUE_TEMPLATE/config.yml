@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: mailto:security@dekka.cloud
+    about: Email security@dekka.cloud privately, and never open an issue about it.
+  - name: Report a code of conduct problem
+    url: mailto:hello@dekka.cloud
+    about: Email hello@dekka.cloud, and we'll keep your report private.
