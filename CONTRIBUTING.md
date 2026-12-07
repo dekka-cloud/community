@@ -23,7 +23,7 @@ Fork this repository and make a folder for your post under `posts/`, named with 
 | `ties` | Any job, payment or other tie to a company the post mentions, or `none`. |
 | `topic` | The number of the topic issue, if there is one. |
 
-Put images in the same folder and link them with a relative path, such as `![The build log](./build-log.png)`. Images can be PNG, JPEG, WebP or GIF, up to 1 MB each. Benchmarks keep their scripts and raw results in a `data/` folder beside the post.
+Charts, diagrams and screenshots are encouraged, and [GUIDELINES.md](GUIDELINES.md#charts-diagrams-and-screenshots) has tips for making them clear. Put images in the same folder and link them with a relative path, such as `![The build log](./build-log.png)`. Images can be PNG, JPEG, WebP or GIF, up to 1 MB each. Benchmarks keep their scripts and raw results, and any chart's data and the script that drew it, in a `data/` folder beside the post.
 
 Write in Markdown, including GitHub's tables and task lists. Raw HTML isn't rendered, and images from other websites aren't shown, so everything a post needs lives in its folder.
 
