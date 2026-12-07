@@ -31,10 +31,17 @@ Write in Markdown, including GitHub's tables and task lists. Raw HTML isn't rend
 
 Open a pull request from your fork and fill in its checklist. An automatic check confirms the front matter, images and folder layout, and tells you exactly what to fix if something is off.
 
-A reviewer reads the post, tries the steps or reruns the benchmark where that's practical, and suggests changes in the pull request. Most posts go through a round or two. When it's ready, the reviewer merges it and it appears on [dekka.cloud/blog/community](https://dekka.cloud/blog/community) within a few minutes.
+Any member of the Dekka team can review, and every post needs one approval from someone other than its author. A reviewer reads the post, tries the steps or reruns the benchmark where that's practical, and suggests changes in the pull request. Most posts go through a round or two. When it's ready, the reviewer merges it and it appears on [dekka.cloud/blog/community](https://dekka.cloud/blog/community) within a few minutes.
 
 ## 4. After it's published
 
-Each published post earns its author Dekka credit, added to the Dekka account you name in the pull request. You can share the post anywhere, and you may republish it on your own site once it's live here, with a link back to the original.
+Each published post earns its author Dekka credit, added to the Dekka account you name in the pull request. Reviewers set the amount for each topic, weighing the work it takes, and it's stated on the topic before you claim it. As a guide:
+
+| Kind of post | Typical credit |
+|---|---|
+| Perspectives and event write-ups | GH₵50 |
+| Guides, explainers, build stories and AI tutorials | GH₵100 |
+| Benchmarks and migration stories | GH₵200 |
+ You can share the post anywhere, and you may republish it on your own site once it's live here, with a link back to the original.
 
 If something in your post goes out of date, open a pull request with the fix, or ask a reviewer to add a correction note.

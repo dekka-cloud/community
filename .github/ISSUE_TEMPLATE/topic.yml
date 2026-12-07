@@ -20,4 +20,4 @@ body:
     id: credit
     attributes:
       label: Dekka credit for the author
-      description: The amount of credit the published post earns.
+      description: "The credit the published post earns, for example GH₵50 for a perspective or event write-up, GH₵100 for a guide, explainer, build story or AI tutorial, and GH₵200 for a benchmark or migration story."
