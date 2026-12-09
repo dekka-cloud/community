@@ -23,18 +23,18 @@ Fork this repository and make a folder for your post under `posts/`, named with 
 | `ties` | Any job, payment or other tie to a company the post mentions, or `none`. |
 | `topic` | The number of the topic issue, if there is one. |
 
-Put images in the same folder and link them with a relative path, such as `![The build log](./build-log.png)`. Images can be PNG, JPEG, WebP or GIF, up to 1 MB each. Benchmarks keep their scripts and raw results in a `data/` folder beside the post.
+Charts, diagrams and screenshots are encouraged, and [GUIDELINES.md](GUIDELINES.md#charts-diagrams-and-screenshots) has tips for making them clear. Put images in the same folder and link them with a relative path, such as `![The build log](./build-log.png)`. Images can be PNG, JPEG, WebP or GIF, up to 1 MB each. Benchmarks keep their scripts and raw results, and any chart's data and the script that drew it, in a `data/` folder beside the post.
 
 Write in Markdown, including GitHub's tables and task lists. Raw HTML isn't rendered, and images from other websites aren't shown, so everything a post needs lives in its folder.
 
 ## 3. Open a pull request
 
-Open a pull request from your fork and fill in its checklist. An automatic check confirms the front matter, images and folder layout, and tells you exactly what to fix if something is off.
+Open a pull request from your fork and fill in its checklist, which includes agreeing to the [contributor terms](TERMS.md). Everything in a pull request is public from the moment you open it. An automatic check confirms the front matter, images and folder layout, and tells you exactly what to fix if something is off.
 
-A reviewer reads the post, tries the steps or reruns the benchmark where that's practical, and suggests changes in the pull request. Most posts go through a round or two. When it's ready, the reviewer merges it and it appears on [dekka.cloud/blog/community](https://dekka.cloud/blog/community) within a few minutes.
+Any member of the Dekka team can review, and every post needs one approval from someone other than its author. A reviewer reads the post, tries the steps or reruns the benchmark where that's practical, and suggests changes in the pull request. Most posts go through a round or two. When it's ready, the reviewer merges it and it appears on [dekka.cloud/blog/community](https://dekka.cloud/blog/community) within a few minutes.
 
 ## 4. After it's published
 
-Each published post earns its author Dekka credit, added to the Dekka account you name in the pull request. You can share the post anywhere, and you may republish it on your own site once it's live here, with a link back to the original.
+You can share the post anywhere, and you may republish it on your own site once it's live here, with a link back to the original.
 
 If something in your post goes out of date, open a pull request with the fix, or ask a reviewer to add a correction note.

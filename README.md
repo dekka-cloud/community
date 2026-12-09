@@ -12,7 +12,7 @@ This is where people who build on Dekka write for the community blog at [dekka.c
 
 ## The fine print
 
-Everyone here follows the [code of conduct](CODE_OF_CONDUCT.md). By opening a pull request you agree to the [contributor terms](TERMS.md): you keep the copyright to your post, and it's published under [CC BY 4.0](LICENSE). Code and scripts in this repository are under the [MIT licence](LICENSE-CODE).
+Everyone here follows the [code of conduct](CODE_OF_CONDUCT.md). Contributors must be 18 or older and agree to the [contributor terms](TERMS.md) when they open a pull request. You keep the copyright to your post, and from the moment you open the pull request it's public and licensed under [CC BY 4.0](LICENSE). Code and scripts in this repository are under the [MIT licence](LICENSE-CODE).
 
 Posts on the community blog are their authors' own views. Dekka's own writing lives on the [Official](https://dekka.cloud/blog) tab.
 

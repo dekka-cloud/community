@@ -22,7 +22,11 @@ Write each step as something the reader does, with the command or setting they n
 php artisan migrate --force
 ```
 
-![What the reader should see](./screenshot.png)
+![What the reader should see after the migration runs](./screenshot.png)
+
+Where numbers tell the story, add a chart, and keep its data and the script that drew it in `data/`.
+
+![Build time in seconds for each deploy, first and cached](./build-times.png)
 
 ## What to try next
 
