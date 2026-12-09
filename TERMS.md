@@ -54,28 +54,22 @@ Dekka decides whether and when to publish a submission, and may decline one with
 - **If the post breaks these terms.** Dekka may take it down at any time.
 - **If someone complains.** Anyone who believes a post infringes their rights, defames them or exposes their personal data can email hello@dekka.cloud. Dekka may hide the post while it looks into the complaint, will tell you about it, and will give you 7 days to respond. Dekka then decides whether to restore the post, add a correction note with your agreement, or remove it.
 
-## 9. Credit
+## 9. Your personal data
 
-When a post is published, Dekka adds the credit stated on its topic to the Dekka account you named in the pull request. If no amount was stated before you claimed the topic, Dekka isn't obliged to give any.
+To run the blog, Dekka uses your name, GitHub username and profile link, which it publishes with your post. Dekka handles them as described in its [privacy notice](https://dekka.cloud/legal/privacy).
 
-Credit is a thank-you, not a fee. It isn't a salary or a payment for services, and it doesn't make you an employee, contractor or agent of Dekka. It can only be spent on Dekka, can't be exchanged for cash or transferred, and follows the [Dekka terms](https://dekka.cloud/legal/terms). You're responsible for any tax that applies to you.
-
-## 10. Your personal data
-
-To run the blog, Dekka uses your name, GitHub username and profile link, which it publishes with your post, and the Dekka account email you give for credit, which it never publishes. Dekka handles them as described in its [privacy notice](https://dekka.cloud/legal/privacy).
-
-## 11. Security reports
+## 10. Security reports
 
 If you find what looks like a security problem in Dekka, email security@dekka.cloud before telling anyone else, and don't write about it until Dekka has fixed it and agreed a date with you. Dekka won't take legal action against you for testing Dekka in good faith if you only use your own Dekka account, don't access, change or delete anyone else's data, don't disrupt the service for others, and report what you find promptly and privately. This promise covers Dekka only, and can't cover testing of any other company's service.
 
-## 12. No warranty from Dekka
+## 11. No warranty from Dekka
 
 The blog, this repository and the checks in it are provided as they are. Dekka doesn't promise that a post will be published, stay published, or reach any audience.
 
-## 13. Law and disputes
+## 12. Law and disputes
 
 These terms are governed by the laws of Ghana, and the courts in Accra decide any dispute about them.
 
-## 14. Changes to these terms
+## 13. Changes to these terms
 
 Dekka may update these terms. An update applies only to pull requests opened after it's merged here, and the history of this file shows every version.

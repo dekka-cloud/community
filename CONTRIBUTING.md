@@ -35,14 +35,6 @@ Any member of the Dekka team can review, and every post needs one approval from 
 
 ## 4. After it's published
 
-Each published post earns its author Dekka credit, added to the Dekka account you name in the pull request. Reviewers set the amount for each topic, weighing the work it takes, and it's stated on the topic before you claim it. As a guide:
-
-| Kind of post | Typical credit |
-|---|---|
-| Perspectives and event write-ups | GH₵50 |
-| Guides, explainers, build stories and AI tutorials | GH₵100 |
-| Benchmarks and migration stories | GH₵200 |
-
 You can share the post anywhere, and you may republish it on your own site once it's live here, with a link back to the original.
 
 If something in your post goes out of date, open a pull request with the fix, or ask a reviewer to add a correction note.
