@@ -17,6 +17,16 @@ Posts in Twi, Ga, Ewe, Pidgin and other languages are as welcome as posts in Eng
 
 Write for someone who will follow along at their own laptop, and give them what they need to get from where they start to where you finish. Specific beats grand, so name the version, the command, the error message and the number, and leave out adjectives that a reader can't check. Keep it as short as the subject allows.
 
+## Charts, diagrams and screenshots
+
+Show your work wherever a picture says it faster than prose. A chart of your benchmark results, a diagram of how your services connect, or a screenshot of the step a reader is on often does more than a paragraph, and the best posts tend to have several.
+
+- Export charts and diagrams as PNG or WebP, at twice the size they'll appear so they stay sharp, and keep each file under 1 MB.
+- Label axes with their units, say what each colour means on the chart itself, and pick colours that still read for someone who is colour-blind.
+- Put the data and the script or notebook that drew each chart in the post's `data/` folder, so a reader can redraw it or check it.
+- Give every image alt text that says what it shows and what the reader should take from it, such as "Median page load by network: Accra 0.4 s, Frankfurt 1.2 s".
+- Crop screenshots to what matters, and blur anything private, including emails, keys, tokens and account names.
+
 ## Using AI tools
 
 You may use AI tools to help draft, edit or translate, as long as the post stays yours.
@@ -48,4 +58,4 @@ Naming other platforms is fine when the comparison is fair.
 
 ## Edits, corrections and removal
 
-Reviewers may edit a post for clarity, length and these rules before it goes live, and will agree any change of meaning with you first. After publication, Dekka may add a correction note when a fact changes, and may take down a post that turns out to break these rules. You can ask for your own post to be taken down at any time by opening an issue or emailing hello@dekka.cloud.
+Reviewers suggest changes in the pull request, and only the changes you accept are made. Once a post is live, Dekka never rewrites it, though it may add a note marked as its own when a fact changes, or take the post down if it breaks these rules. You can ask for your own post to be taken down at any time by opening an issue or emailing hello@dekka.cloud. The [contributor terms](TERMS.md) set all of this out in full.
